@@ -5,8 +5,13 @@ function toggleDarkMode() {
 
 // ========== TEXT TO SPEECH ==========
 function getTTSUrl(text) {
-    return "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=si&q=" + encodeURIComponent(text);
+    let googleTTS = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=si&q=" 
+                    + encodeURIComponent(text);
+
+    // Use CORS proxy
+    return "https://api.allorigins.win/raw?url=" + encodeURIComponent(googleTTS);
 }
+
 
 function speakText() {
     let text = document.getElementById("ttsText").value;
