@@ -3,7 +3,7 @@
 > A modern web-based application for Sinhala Text-to-Speech and Speech-to-Text conversion.
 
 🌐 **Live Demo:**  
-👉 https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/](https://akila-prabath.github.io/sinhala-tts-stt-web/
+👉 https://akila-prabath.github.io/sinhala-tts-stt-web/
 
 ---
 
@@ -50,7 +50,8 @@ This project is built fully using **HTML, CSS, and JavaScript** and works direct
 
 ## 📸 Screenshots
 
-<img width="1879" height="897" alt="Screenshot 2026-01-26 121606" src="https://github.com/user-attachments/assets/c559ef9c-14dd-4ef1-9be4-f2cd5483e0a9" />
+<img width="1889" height="892" alt="Screenshot 2026-01-26 145245" src="https://github.com/user-attachments/assets/6b8c4e3c-ed2a-47e3-9e67-c7f7dbeb8a57" />
+
 
 ---
 
@@ -76,7 +77,7 @@ This project is built fully using **HTML, CSS, and JavaScript** and works direct
 - Internet connection is required for:
   - Text to Speech
   - Speech Recognition
-
+The system uses a public CORS proxy to access Google Sinhala TTS because direct access is blocked by cross-origin policies.
 ---
 
 
