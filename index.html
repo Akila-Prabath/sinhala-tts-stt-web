@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sinhala Speech System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <header>
+        <h1> Sinhala Text and Speech Converter</h1>
+        <!-- <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button> -->
+    </header>
+
+    <div class="grid">
+
+        <!-- Text to Speech -->
+        <div class="card">
+            <h2> Text to Speech</h2>
+
+            <textarea id="ttsText" placeholder="සිංහලෙන් ටයිප් කරන්න..."></textarea>
+
+            <div class="controls">
+                <select id="voiceSelect">
+                    <option value="normal"> Normal Voice</option>
+                    <option value="slow"> Slow Voice</option>
+                </select>
+
+                <button class="primary" onclick="speakText()">▶ Speak</button>
+                <button onclick="downloadMP3()"> Download MP3</button>
+                <button onclick="clearTTS()"> Clear</button>
+            </div>
+
+            <p class="hint">Type Sinhala text and click Speak or Download</p>
+        </div>
+
+        <!-- Speech to Text -->
+        <div class="card">
+            <h2> Speech to Text</h2>
+
+            <button class="mic-btn" onclick="startListening()">🎙 Start Listening</button>
+
+            <textarea id="sttResult" placeholder="ඔබ පවසන වචන මෙහි පෙන්වයි..."></textarea>
+
+            <div class="controls">
+                <button onclick="copyText()"> Copy Text</button>
+                <button onclick="clearSTT()"> Clear</button>
+            </div>
+
+            <p id="status" class="hint">Click button and speak in Sinhala</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Built by Akila Prabath • Sinhala NLP Project</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
